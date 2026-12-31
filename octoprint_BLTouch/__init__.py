@@ -38,13 +38,13 @@ class BLTouchPlugin(octoprint.plugin.AssetPlugin, octoprint.plugin.TemplatePlugi
 				stable_branch=dict(
 					name="Stable",
 					branch="master",
-					comittish=["master"]
+					commitish=["master"]
 				),
 				prerelease_branches=[
 					dict(
 						name="Release Candidate",
 						branch="rc",
-						comittish=["rc", "master"]
+						commitish=["rc", "master"]
 					)
 				],
 

@@ -73,13 +73,9 @@ $(function() {
     };
 
     // view model class, parameters for constructor, container to bind to
-    ADDITIONAL_VIEWMODELS.push([
-        BLTouchViewModel,
-
-        // e.g. loginStateViewModel, settingsViewModel, ...
-        ["controlViewModel","settingsViewModel"],
-
-        // e.g. #settings_plugin_BLTouch, #tab_plugin_BLTouch, ...
-        ["settings_plugin_BLTouch_form"]
-    ]);
+    ADDITIONAL_VIEWMODELS.push({
+        construct: BLTouchViewModel,
+        dependencies: ["controlViewModel","settingsViewModel"],
+        elements: ["settings_plugin_BLTouch_form"]
+    });
 });

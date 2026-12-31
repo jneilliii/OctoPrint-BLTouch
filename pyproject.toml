@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OctoPrint-BLTouch"
-version = "0.3.5"
+version = "0.3.6"
 description = "Plugin to add control buttons to the control tab of OctoPrint for the BLTouch."
 authors = [
     { name = "jneilliii", email = "jneilliii@gmail.com" },
